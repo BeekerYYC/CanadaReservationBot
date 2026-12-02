@@ -6,6 +6,10 @@ Backcountry Camping** (Yoho National Park) and emails you when a night opens up.
 Runs on GitHub Actions. No server, no dependencies outside the Python standard
 library.
 
+This README covers how the bot works. [`CLAUDE.md`](CLAUDE.md) covers why it
+works that way — the goals, the problems it had to solve, and the invariants
+that should not be refactored away.
+
 ## Status: paused
 
 The 2026 season is done, so both scheduled workflows are switched off — the
